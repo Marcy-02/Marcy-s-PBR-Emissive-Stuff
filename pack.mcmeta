@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": [15, 84],
+    "min_format": [15, 0],
+    "max_format": [84, 0],
+    "description": "Some Stuff §r§fnow §r§6§lGLOWS! §r§f- §r§f§r§3§lMade by Marcy_02§r"
+  }
+}
